@@ -44,7 +44,7 @@
     실기 사용 시 더 긴 로딩 시간이나 예상치 못한 오류 등의 가능성은 존재합니다.
   - 일부 백신이 처음 보는 프로그램을 의심할 수 있습니다. 받은 곳이 아래 배포처가 맞는지 확인하세요.
 
-★ 배포처<br><img width="1280" height="960" alt="ときめきメモリアル　ドラマシリーズ　ｖｏｌ．１　虹色の青春 2026-11-28-07-22-49" src="https://github.com/user-attachments/assets/f43adaa9-6612-475f-ab17-52b168068670" />
+★ 배포처<br>
 
   〔https://17labs.tistory.com〕
   〔https://github.com/17LABORATORY/〕
@@ -100,8 +100,9 @@
 
 <img width="1280" height="960" alt="ときめきメモリアル　ドラマシリーズ　ｖｏｌ．１　虹色の青春 2026-11-28-07-19-35" src="https://github.com/user-attachments/assets/8497edf7-2753-49f1-ba32-b6e8e8f4df50" />
 
-
+<img width="1280" height="960" alt="ときめきメモリアル　ドラマシリーズ　ｖｏｌ．１　虹色の青春 2026-11-28-07-22-49" src="https://github.com/user-attachments/assets/8d6b9b50-6ac0-4e1a-ad92-02d6497bed1f" />
 
 <img width="1280" height="960" alt="ときめきメモリアル　ドラマシリーズ　ｖｏｌ．１　虹色の青春 2026-11-28-07-27-45" src="https://github.com/user-attachments/assets/d7d79b2d-e22c-4543-a1ca-e29a5de9dc0a" />
 
+<img width="1280" height="960" alt="ときめきメモリアル　ドラマシリーズ　ｖｏｌ．１　虹色の青春 2026-11-28-07-25-06" src="https://github.com/user-attachments/assets/97c4362f-3d9a-4c1d-8536-323db720df4f" />
 
