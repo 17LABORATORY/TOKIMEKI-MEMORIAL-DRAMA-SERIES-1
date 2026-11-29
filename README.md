@@ -46,8 +46,8 @@
 
 ★ 배포처<br>
 
-  〔https://17labs.tistory.com〕
-  〔https://github.com/17LABORATORY/〕
+  https://17labs.tistory.com<br>
+  https://github.com/17LABORATORY/<br>
 
 [바뀐 점]
 2026-11-28
